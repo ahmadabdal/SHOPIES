@@ -1,0 +1,22 @@
+{
+  "name": "shopies",
+  "version": "1.0.0",
+  "description": "E commerce website",
+  "license": "ISC",
+  "author": "abdal",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+   "start":"node backend/app.js",
+   "dev":"NODE_ENV=DEVELOPEMT nodemon backend/app.js",
+   "prod":"NODE_ENV=PRODUCTION nodemon backend/app.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "mongoose": "^8.18.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
