@@ -2,14 +2,16 @@ import express from "express";
 import dotenv from "dotenv";
 import mongoose from "mongoose";
 import { connectDB } from "./config/dbconnect.js";
+import productRoutes from './routes/products.js';
 const app = express();
 
 dotenv.config({path:"./backend/config/config.env"});
 connectDB();
 
+app.use(express.json()); // to accept json data in body
+
 
 // Importing routes
-import productRoutes from './routes/products.js';
 
 app.use('/api/v1',productRoutes);
 

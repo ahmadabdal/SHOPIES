@@ -9,7 +9,8 @@
   "scripts": {
    "start":"node backend/app.js",
    "dev":"NODE_ENV=DEVELOPEMT nodemon backend/app.js",
-   "prod":"NODE_ENV=PRODUCTION nodemon backend/app.js"
+   "prod":"NODE_ENV=PRODUCTION nodemon backend/app.js",
+   "seeder":"node backend/seeder/seeder.js"
   },
   "dependencies": {
     "dotenv": "^17.2.1",
